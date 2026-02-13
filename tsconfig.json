@@ -13,6 +13,8 @@
     "isolatedModules": true,
     "jsx": "preserve",
     "incremental": true,
+    "types": ["@types/video.js"],
+    "noImplicitAny":false,
     "plugins": [
       {
         "name": "next"

@@ -2,6 +2,20 @@
 @tailwind components;
 @tailwind utilities;
 
+.vjs-custom-theme .vjs-big-play-button {
+  border-radius: 50% !important;
+      height: 60px !important;
+      width: 60px !important;
+  /* display: flex !important; */
+  align-items: center !important;
+  justify-content: center !important;
+  border: none !important;
+  background: rgba(255, 255, 255, 0.2) !important;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1) !important;
+  backdrop-filter: blur(5.9px) !important;
+  -webkit-backdrop-filter: blur(5.9px) !important;
+}
+
 :root {
   --background: #ffffff;
   --foreground: #171717;
