@@ -46,7 +46,7 @@ export default function Home() {
           thumbnails="/thumbnails/thumbnails.vtt"
           icons={defaultLayoutIcons}
           colorScheme="system"
-        />
+/>
       </MediaPlayer>
     </div>
   );
